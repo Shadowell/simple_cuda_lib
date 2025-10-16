@@ -101,6 +101,8 @@
 > 🎨 **架构图**: 查看 [`docs/cuda_architecture_diagram.txt`](docs/cuda_architecture_diagram.txt) 获取详细的ASCII架构图
 > 
 > 🚀 **NVIDIA CUDA架构深度解析**: 查看 [`docs/nvidia_cuda_architecture.md`](docs/nvidia_cuda_architecture.md) 获取CUDA架构详解和开源项目资源
+> 
+> 🔥 **PyTorch深度解析**: 查看 [`docs/pytorch_deep_dive.md`](docs/pytorch_deep_dive.md) 获取PyTorch框架详解、最佳实践和生态系统
 
 ## 📋 系统要求
 
