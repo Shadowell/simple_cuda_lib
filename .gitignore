@@ -1,0 +1,58 @@
+# Build directories
+build/
+bin/
+lib/
+
+# Object files
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.a
+
+# Executables
+*.exe
+*.out
+*.app
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps
+
+# CUDA compiled files
+*.ptx
+*.cubin
+*.fatbin
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# NVIDIA Nsight files
+*.nvprof
+*.qdrep
+*.qdstrm
